@@ -37,6 +37,7 @@ public class Problem1 {
 
     public static void main(String[] args) throws FileNotFoundException {
         Readme readme = new Readme();
+        String fileName;
         try (Scanner scanner = new Scanner(System.in)) {
 
             // Read the title.
@@ -60,9 +61,12 @@ public class Problem1 {
             System.out.println("Type the command to run the project: ");
             String command = scanner.nextLine().strip();
             readme.setCommand(command);
+
+            System.out.println("Enter the file name that it should be saved under: ");
+            fileName = scanner.nextLine().strip();
         }
 
-        File readmeFile = new File("README.md");
+        File readmeFile = new File(fileName);
         try (PrintWriter printWriter = new PrintWriter(readmeFile)) {
             printWriter.print(readme);
         }
