@@ -1,10 +1,10 @@
-# Lab 11
+# Week13Lab
 
-Beginning of file manipulation
+This is the description for the week 13 lab
 
 ## Requirements:
 
-- A computer able to run a java program
+- A computer able to run a .java program.
 
 ## Running:
 
